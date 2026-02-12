@@ -1,0 +1,7 @@
+{
+  "name": "Lumière: Romantic Gesture Experience",
+  "description": "An interactive, gesture-controlled romantic invitation app. Use hand gestures to unlock a special candlelit dinner proposal, featuring AI-generated romantic plans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
